@@ -3,13 +3,13 @@
 <suite name="Failed suite [Surefire suite]" verbose="0">
   <test thread-count="5" name="Surefire test(failed)" verbose="0">
     <classes>
-      <class name="pages.SearchTest">
+      <class name="test.regression.SearchTest">
         <methods>
-          <include name="googleSearch"/>
           <include name="capabilitiesConfigurations"/>
           <include name="stopExecutions"/>
+          <include name="googleSearch"/>
         </methods>
-      </class> <!-- pages.SearchTest -->
+      </class> <!-- test.regression.SearchTest -->
     </classes>
   </test> <!-- Surefire test(failed) -->
 </suite> <!-- Failed suite [Surefire suite] -->

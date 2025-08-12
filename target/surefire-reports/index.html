@@ -103,7 +103,7 @@
                     <div class="method-list-content failed suite-Surefire_suite">
                       <span>
                         <img src="failed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Surefire_suite" title="pages.SearchTest" class="method navigator-link" hash-for-method="googleSearch">googleSearch</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Surefire_suite" title="test.regression.SearchTest" class="method navigator-link" hash-for-method="googleSearch">googleSearch</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                     </div> <!-- method-list-content failed suite-Surefire_suite -->
@@ -121,7 +121,7 @@
           <div class="suite-Surefire_suite-class-failed">
             <div class="main-panel-header rounded-window-top">
               <img src="failed.png"/>
-              <span class="class-name">pages.SearchTest</span>
+              <span class="class-name">test.regression.SearchTest</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
@@ -129,24 +129,26 @@
                   <a name="googleSearch">
                   </a> <!-- googleSearch -->
                   <span class="method-name">googleSearch</span>
-                  <div class="stack-trace">org.openqa.selenium.InvalidElementStateException: Cannot set the element to &apos;Tiktok&apos;. Did you interact with the correct element?
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
 Build info: version: &apos;4.11.0&apos;, revision: &apos;040bc5406b&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;24.0.2&apos;
 Driver info: io.appium.java_client.android.AndroidDriver
-Command: [7a9e2b98-1fb1-4f17-a03c-f6a90300b746, sendKeysToElement {id=00000000-0000-258a-0000-004600000054, value=[Ljava.lang.CharSequence;@29a69a35}]
+Command: [52e2df6e-031e-454a-90a3-baacff847564, findElement {using=xpath, value=//android.widget.SearchView[@resource-id=&quot;tsf&quot;]/android.view.View[1]}]
 Capabilities {appium:appActivity: com.google.android.apps.chr..., appium:appPackage: com.android.chrome, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {appActivity: com.google.android.apps.chr..., appPackage: com.android.chrome, automationName: UiAutomator2, deviceName: Infinix X6871, newCommandTimeout: 60, noReset: true, platformName: ANDROID, platformVersion: 15, udid: 124322552Q100460}, appium:deviceApiLevel: 35, appium:deviceManufacturer: INFINIX, appium:deviceModel: Infinix X6871, appium:deviceName: 124322552Q100460, appium:deviceScreenDensity: 480, appium:deviceScreenSize: 1080x2436, appium:deviceUDID: 124322552Q100460, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 60, appium:noReset: true, appium:pixelRatio: 3, appium:platformVersion: 15, appium:statBarHeight: 108, appium:takesScreenshot: true, appium:udid: 124322552Q100460, appium:viewportRect: {height: 2328, left: 0, top: 108, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
-Element: [[AndroidDriver:  on ANDROID (7a9e2b98-1fb1-4f17-a03c-f6a90300b746)] -&gt; xpath: //android.widget.SearchView[@resource-id=&quot;tsf&quot;]/android.view.View[1]]
-Session ID: 7a9e2b98-1fb1-4f17-a03c-f6a90300b746
+Session ID: 52e2df6e-031e-454a-90a3-baacff847564
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
 	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
 	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:250)
 	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
-	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:224)
-	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:111)
-	at pages.SearchTest.googleSearch(SearchTest.java:14)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at test.regression.SearchTest.googleSearch(SearchTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
 ... Removed 33 stack frames
 </div> <!-- stack-trace -->
                 </div> <!-- method-content -->
@@ -164,7 +166,7 @@ Session ID: 7a9e2b98-1fb1-4f17-a03c-f6a90300b746
 &lt;suite name=&quot;Surefire suite&quot; verbose=&quot;0&quot;&gt;
   &lt;test thread-count=&quot;5&quot; name=&quot;Surefire test&quot; verbose=&quot;0&quot;&gt;
     &lt;classes&gt;
-      &lt;class name=&quot;pages.SearchTest&quot;/&gt;
+      &lt;class name=&quot;test.regression.SearchTest&quot;/&gt;
     &lt;/classes&gt;
   &lt;/test&gt; &lt;!-- Surefire test --&gt;
 &lt;/suite&gt; &lt;!-- Surefire suite --&gt;
@@ -207,13 +209,13 @@ data.addColumn('number', 'Time (ms)');
 data.addRows(1);
 data.setCell(0, 0, 0)
 data.setCell(0, 1, 'googleSearch')
-data.setCell(0, 2, 'pages.SearchTest')
-data.setCell(0, 3, 4642);
+data.setCell(0, 2, 'test.regression.SearchTest')
+data.setCell(0, 3, 5743);
 window.suiteTableData['Surefire_suite']= { tableData: data, tableDiv: 'times-div-Surefire_suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 4 seconds</span>
+              <span class="suite-total-time">Total running time: 5 seconds</span>
               <div id="times-div-Surefire_suite">
               </div> <!-- times-div-Surefire_suite -->
             </div> <!-- times-div -->
@@ -239,7 +241,7 @@ return data;
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="chronological-class">
-              <div class="chronological-class-name">pages.SearchTest</div> <!-- chronological-class-name -->
+              <div class="chronological-class-name">test.regression.SearchTest</div> <!-- chronological-class-name -->
               <div class="configuration-test before">
                 <span class="method-name">capabilitiesConfigurations</span>
                 <span class="method-start">0 ms</span>
@@ -248,11 +250,11 @@ return data;
                 <img src="failed.png">
                 </img>
                 <span class="method-name">googleSearch</span>
-                <span class="method-start">14434 ms</span>
+                <span class="method-start">5808 ms</span>
               </div> <!-- test-method -->
               <div class="configuration-test after">
                 <span class="method-name">stopExecutions</span>
-                <span class="method-start">19132 ms</span>
+                <span class="method-start">11711 ms</span>
               </div> <!-- configuration-test after -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

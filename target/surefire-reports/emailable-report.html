@@ -9,28 +9,30 @@
 <table>
 <tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
 <tr><th colspan="8">Surefire suite</th></tr>
-<tr><td><a href="#t0">Surefire test</a></td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num attn">1</td><td class="num">19,449</td><td></td><td></td></tr>
+<tr><td><a href="#t0">Surefire test</a></td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num attn">1</td><td class="num">12,450</td><td></td><td></td></tr>
 </table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Surefire suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Surefire test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">pages.SearchTest</td><td><a href="#m0">googleSearch</a></td><td rowspan="1">1754911107285</td><td rowspan="1">4642</td></tr></tbody>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Surefire suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Surefire test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">test.regression.SearchTest</td><td><a href="#m0">googleSearch</a></td><td rowspan="1">1755008012415</td><td rowspan="1">5743</td></tr></tbody>
 </table>
-<h2>Surefire test</h2><h3 id="m0">pages.SearchTest#googleSearch</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.InvalidElementStateException: Cannot set the element to &apos;Tiktok&apos;. Did you interact with the correct element?
+<h2>Surefire test</h2><h3 id="m0">test.regression.SearchTest#googleSearch</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.NoSuchElementException: An element could not be located on the page using the given search parameters.
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
 Build info: version: &apos;4.11.0&apos;, revision: &apos;040bc5406b&apos;
-System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.8&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;24.0.2&apos;
 Driver info: io.appium.java_client.android.AndroidDriver
-Command: [7a9e2b98-1fb1-4f17-a03c-f6a90300b746, sendKeysToElement {id=00000000-0000-258a-0000-004600000054, value=[Ljava.lang.CharSequence;@29a69a35}]
+Command: [52e2df6e-031e-454a-90a3-baacff847564, findElement {using=xpath, value=//android.widget.SearchView[@resource-id=&quot;tsf&quot;]/android.view.View[1]}]
 Capabilities {appium:appActivity: com.google.android.apps.chr..., appium:appPackage: com.android.chrome, appium:automationName: UiAutomator2, appium:databaseEnabled: false, appium:desired: {appActivity: com.google.android.apps.chr..., appPackage: com.android.chrome, automationName: UiAutomator2, deviceName: Infinix X6871, newCommandTimeout: 60, noReset: true, platformName: ANDROID, platformVersion: 15, udid: 124322552Q100460}, appium:deviceApiLevel: 35, appium:deviceManufacturer: INFINIX, appium:deviceModel: Infinix X6871, appium:deviceName: 124322552Q100460, appium:deviceScreenDensity: 480, appium:deviceScreenSize: 1080x2436, appium:deviceUDID: 124322552Q100460, appium:javascriptEnabled: true, appium:locationContextEnabled: false, appium:networkConnectionEnabled: true, appium:newCommandTimeout: 60, appium:noReset: true, appium:pixelRatio: 3, appium:platformVersion: 15, appium:statBarHeight: 108, appium:takesScreenshot: true, appium:udid: 124322552Q100460, appium:viewportRect: {height: 2328, left: 0, top: 108, width: 1080}, appium:warnings: {}, appium:webStorageEnabled: false, platformName: ANDROID}
-Element: [[AndroidDriver:  on ANDROID (7a9e2b98-1fb1-4f17-a03c-f6a90300b746)] -&gt; xpath: //android.widget.SearchView[@resource-id=&quot;tsf&quot;]/android.view.View[1]]
-Session ID: 7a9e2b98-1fb1-4f17-a03c-f6a90300b746
+Session ID: 52e2df6e-031e-454a-90a3-baacff847564
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
 	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
 	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
 	at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:250)
 	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
-	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:224)
-	at org.openqa.selenium.remote.RemoteWebElement.sendKeys(RemoteWebElement.java:111)
-	at pages.SearchTest.googleSearch(SearchTest.java:14)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at test.regression.SearchTest.googleSearch(SearchTest.java:20)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
 ... Removed 33 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 </body>
 </html>

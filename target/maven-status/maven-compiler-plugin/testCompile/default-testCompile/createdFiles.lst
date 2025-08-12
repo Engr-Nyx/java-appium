@@ -1,2 +1,5 @@
-pages\SearchTest.class
-test\BaseClass.class
+BaseClass.class
+pages\Common.class
+test\regression\SearchTest.class
+pages\BaseClass.class
+utils\LocatorUtil.class
